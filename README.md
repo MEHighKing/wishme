@@ -5,6 +5,21 @@ ground, Christmas trees with blinking lights, passing celebration characters
 and your own wish in the middle. For birthdays, there is a big cake with lit
 candles.
 
+![Snow falling on "Happy Holidays" between two Christmas trees](docs/images/default.webp)
+
+## Showcase
+
+<table>
+  <tr>
+    <td width="50%" align="center"><code>wishme -xmas</code><br><img src="docs/images/christmas.webp" alt="Merry Christmas 2026 with a snowman and a gingerbread man walking past"></td>
+    <td width="50%" align="center"><code>wishme -newyear</code><br><img src="docs/images/new-year.webp" alt="Happy New Year 2027 with a rocket flying past"></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><code>wishme -birthday Highking</code><br><img src="docs/images/birthday.webp" alt="Happy Birthday Highking above a three-tier cake with lit candles"></td>
+    <td width="50%" align="center"><code>wishme -wish &quot;Best Wishes&quot;</code><br><img src="docs/images/custom-wish.webp" alt="Best Wishes between two Christmas trees"></td>
+  </tr>
+</table>
+
 ## Usage
 
 ```
